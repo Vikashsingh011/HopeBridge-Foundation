@@ -1,0 +1,1682 @@
+/* =====================================================
+   HOPEBRIDGE FOUNDATION
+   STYLE.CSS - PART 1
+====================================================== */
+
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f8fafc;
+    color:#1e293b;
+    overflow-x:hidden;
+}
+
+/* ===========================
+   ROOT COLORS
+=========================== */
+
+:root{
+
+    --primary:#16a34a;
+    --secondary:#15803d;
+    --accent:#38bdf8;
+    --dark:#0f172a;
+    --light:#f8fafc;
+    --white:#ffffff;
+    --gray:#64748b;
+
+    --shadow:0 12px 30px rgba(0,0,0,.12);
+
+}
+
+/* ===========================
+   GENERAL
+=========================== */
+
+.section-padding{
+    padding:100px 0;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+}
+
+h1,h2,h3,h4,h5{
+    font-weight:700;
+}
+
+p{
+    color:#475569;
+    line-height:1.8;
+}
+
+.section-text{
+    max-width:700px;
+    margin:auto;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.btn{
+
+    border-radius:50px;
+
+    padding:12px 28px;
+
+    font-weight:600;
+
+    transition:.35s;
+
+}
+
+.btn-success{
+
+    background:var(--primary);
+
+    border:none;
+
+}
+
+.btn-success:hover{
+
+    background:var(--secondary);
+
+    transform:translateY(-3px);
+
+}
+
+.btn-outline-light:hover{
+
+    color:var(--dark);
+
+    background:white;
+
+}
+
+.donate-btn{
+
+    background:var(--primary);
+
+    color:white !important;
+
+    padding:10px 22px !important;
+
+    border-radius:30px;
+
+    margin-left:20px;
+
+}
+
+.donate-btn:hover{
+
+    background:var(--secondary);
+
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+.custom-navbar{
+
+    background:rgba(15,23,42,.85);
+
+    backdrop-filter:blur(12px);
+
+    transition:.4s;
+
+    padding:15px 0;
+
+}
+
+.navbar-brand{
+
+    color:white;
+
+    font-size:30px;
+
+    font-weight:700;
+
+}
+
+.navbar-brand i{
+
+    color:var(--primary);
+
+    margin-right:8px;
+
+}
+
+.nav-link{
+
+    color:white !important;
+
+    margin-left:20px;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+.nav-link:hover{
+
+    color:var(--accent) !important;
+
+}
+
+.navbar-toggler{
+
+    border:none;
+
+}
+
+.navbar-toggler:focus{
+
+    box-shadow:none;
+
+}
+
+/* ===========================
+   HERO SECTION
+=========================== */
+
+.hero{
+
+    background:linear-gradient(
+        rgba(15,23,42,.82),
+        rgba(15,23,42,.82)
+    ),
+    url("images/hero-bg.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    color:white;
+
+    position:relative;
+
+}
+
+.hero-content h5{
+
+    color:var(--accent);
+
+    letter-spacing:2px;
+
+    margin-bottom:20px;
+
+}
+
+.hero-content h1{
+
+    font-size:62px;
+
+    line-height:1.2;
+
+    margin-bottom:25px;
+
+}
+
+.hero-content span{
+
+    color:var(--primary);
+
+}
+
+.hero-content p{
+
+    color:#e2e8f0;
+
+    margin-bottom:35px;
+
+}
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+.hero-image{
+
+    border-radius:20px;
+
+    box-shadow:var(--shadow);
+
+    animation:float 4s ease-in-out infinite;
+
+}
+
+/* ===========================
+   FLOAT ANIMATION
+=========================== */
+
+@keyframes float{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-12px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}
+
+/* ===========================
+   ABOUT SECTION
+=========================== */
+
+.about{
+
+    background:white;
+
+}
+
+.about h5{
+
+    color:var(--primary);
+
+    margin-bottom:15px;
+
+}
+
+.about h2{
+
+    font-size:42px;
+
+    margin-bottom:25px;
+
+}
+
+.about img{
+
+    border-radius:20px;
+
+    box-shadow:var(--shadow);
+
+}
+
+.feature-box{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+    height:100%;
+
+}
+
+.feature-box:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:var(--shadow);
+
+}
+
+.feature-box i{
+
+    font-size:34px;
+
+    color:var(--primary);
+
+    margin-bottom:18px;
+
+}
+
+.feature-box h4{
+
+    margin-bottom:12px;
+
+}
+
+.feature-box p{
+
+    margin:0;
+
+}
+
+/* ===========================
+   SECTION TITLES
+=========================== */
+
+section h5{
+
+    text-transform:uppercase;
+
+    letter-spacing:2px;
+
+    color:var(--primary);
+
+    font-weight:600;
+
+}
+
+section h2{
+
+    font-size:44px;
+
+    margin-bottom:20px;
+
+}
+
+section h2::after{
+
+    content:"";
+
+    display:block;
+
+    width:70px;
+
+    height:4px;
+
+    background:var(--primary);
+
+    margin-top:15px;
+
+    border-radius:50px;
+
+}
+
+.text-center h2::after{
+
+    margin-left:auto;
+
+    margin-right:auto;
+
+}
+
+/* =====================================================
+   STYLE.CSS - PART 2
+   Services • Impact • Projects
+======================================================*/
+
+
+/*==========================
+    SERVICES
+===========================*/
+
+.services{
+    background:#f8fafc;
+}
+
+.services .section-text{
+    margin-bottom:50px;
+}
+
+.service-card{
+
+    background:#ffffff;
+
+    padding:40px 30px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    transition:0.4s;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+
+    height:100%;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.service-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:5px;
+
+    background:var(--primary);
+
+    transform:scaleX(0);
+
+    transition:0.4s;
+
+}
+
+.service-card:hover::before{
+
+    transform:scaleX(1);
+
+}
+
+.service-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 18px 40px rgba(0,0,0,.15);
+
+}
+
+.service-card i{
+
+    font-size:55px;
+
+    color:var(--primary);
+
+    margin-bottom:25px;
+
+    transition:0.3s;
+
+}
+
+.service-card:hover i{
+
+    transform:rotate(10deg) scale(1.1);
+
+    color:var(--accent);
+
+}
+
+.service-card h3{
+
+    margin-bottom:18px;
+
+    font-size:26px;
+
+}
+
+.service-card p{
+
+    margin-bottom:25px;
+
+}
+
+.service-card a{
+
+    color:var(--primary);
+
+    font-weight:600;
+
+    transition:0.3s;
+
+}
+
+.service-card a:hover{
+
+    color:var(--accent);
+
+    letter-spacing:1px;
+
+}
+
+
+/*==========================
+    IMPACT SECTION
+===========================*/
+
+.impact{
+
+    background:linear-gradient(
+        rgba(22,163,74,.95),
+        rgba(21,128,61,.95)
+    );
+
+    padding:90px 0;
+
+    color:white;
+
+}
+
+.counter-box{
+
+    padding:25px;
+
+}
+
+.counter-box h2{
+
+    font-size:60px;
+
+    color:white;
+
+    margin-bottom:10px;
+
+    font-weight:700;
+
+}
+
+.counter-box h2::after{
+
+    display:none;
+
+}
+
+.counter-box p{
+
+    color:#f8fafc;
+
+    font-size:18px;
+
+    font-weight:500;
+
+}
+
+
+/*==========================
+    PROJECTS
+===========================*/
+
+.projects{
+
+    background:white;
+
+}
+
+.project-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    transition:0.4s;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    height:100%;
+
+}
+
+.project-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 18px 40px rgba(0,0,0,.18);
+
+}
+
+.project-card img{
+
+    width:100%;
+
+    height:260px;
+
+    object-fit:cover;
+
+    transition:0.5s;
+
+}
+
+.project-card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+.project-content{
+
+    padding:30px;
+
+}
+
+.project-content h3{
+
+    margin-bottom:18px;
+
+    font-size:28px;
+
+}
+
+.project-content p{
+
+    margin-bottom:25px;
+
+}
+
+.project-content .btn{
+
+    border-radius:40px;
+
+    padding:10px 25px;
+
+}
+
+
+/*==========================
+    SECTION SPACING
+===========================*/
+
+.services,
+.projects{
+
+    position:relative;
+
+}
+
+.services::before,
+.projects::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    top:0;
+
+    width:120px;
+
+    height:4px;
+
+    background:var(--primary);
+
+    border-radius:50px;
+
+}
+
+
+/*==========================
+    HOVER EFFECTS
+===========================*/
+
+.service-card,
+.project-card,
+.counter-box{
+
+    transition:0.35s ease;
+
+}
+
+.counter-box:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+/*==========================
+    BUTTON IMPROVEMENTS
+===========================*/
+
+.project-content .btn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+.service-card a{
+
+    display:inline-block;
+
+}
+
+.service-card a:hover{
+
+    transform:translateX(5px);
+
+}
+
+
+/*==========================
+    RESPONSIVE (PART 2)
+===========================*/
+
+@media(max-width:992px){
+
+.service-card{
+
+    padding:30px 25px;
+
+}
+
+.project-card img{
+
+    height:220px;
+
+}
+
+.counter-box h2{
+
+    font-size:48px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.counter-box{
+
+    margin-bottom:30px;
+
+}
+
+.counter-box h2{
+
+    font-size:42px;
+
+}
+
+.service-card{
+
+    margin-bottom:20px;
+
+}
+
+.project-content{
+
+    padding:25px;
+
+}
+
+.project-content h3{
+
+    font-size:24px;
+
+}
+
+}
+
+/* =====================================================
+   STYLE.CSS - PART 3
+   Gallery • Testimonials • Volunteer • Donation • Contact
+======================================================*/
+
+/*==========================
+        GALLERY
+===========================*/
+
+.gallery{
+    background:#f8fafc;
+}
+
+.gallery-img{
+
+    width:100%;
+
+    height:280px;
+
+    object-fit:cover;
+
+    border-radius:18px;
+
+    transition:0.4s;
+
+    cursor:pointer;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.gallery-img:hover{
+
+    transform:scale(1.05);
+
+    box-shadow:0 18px 40px rgba(0,0,0,.18);
+
+}
+
+
+/*==========================
+      TESTIMONIALS
+===========================*/
+
+.testimonial{
+
+    background:white;
+
+}
+
+.testimonial-card{
+
+    background:#ffffff;
+
+    border-radius:20px;
+
+    padding:35px 30px;
+
+    text-align:center;
+
+    transition:.4s;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    height:100%;
+
+}
+
+.testimonial-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 18px 40px rgba(0,0,0,.18);
+
+}
+
+.testimonial-img{
+
+    width:110px;
+
+    height:110px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    margin:0 auto 20px;
+
+    border:5px solid var(--primary);
+
+}
+
+.testimonial-card p{
+
+    font-style:italic;
+
+    margin-bottom:20px;
+
+}
+
+.testimonial-card h4{
+
+    margin-bottom:5px;
+
+}
+
+.testimonial-card span{
+
+    color:var(--gray);
+
+    font-size:15px;
+
+}
+
+
+/*==========================
+      VOLUNTEER CTA
+===========================*/
+
+.volunteer{
+
+    background:linear-gradient(
+        rgba(15,23,42,.92),
+        rgba(15,23,42,.92)
+    ),
+    url("images/volunteer.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    padding:90px 0;
+
+    color:white;
+
+}
+
+.volunteer h2{
+
+    color:white;
+
+    font-size:42px;
+
+}
+
+.volunteer h2::after{
+
+    display:none;
+
+}
+
+.volunteer p{
+
+    color:#e2e8f0;
+
+    margin-top:15px;
+
+}
+
+.volunteer .btn{
+
+    border-radius:50px;
+
+    padding:15px 35px;
+
+    font-size:18px;
+
+}
+
+
+/*==========================
+      DONATION
+===========================*/
+
+.donation{
+
+    background:#f8fafc;
+
+    text-align:center;
+
+}
+
+.donation h2{
+
+    margin-bottom:20px;
+
+}
+
+.donation p{
+
+    max-width:700px;
+
+    margin:0 auto 35px;
+
+}
+
+.donation .btn{
+
+    padding:15px 40px;
+
+    font-size:18px;
+
+}
+
+
+/*==========================
+      CONTACT
+===========================*/
+
+.contact{
+
+    background:white;
+
+}
+
+.contact h2{
+
+    margin-bottom:20px;
+
+}
+
+.contact form{
+
+    margin-top:30px;
+
+}
+
+.contact .form-control{
+
+    padding:15px;
+
+    border-radius:12px;
+
+    border:1px solid #dbe4ef;
+
+    margin-bottom:20px;
+
+    box-shadow:none;
+
+    transition:.3s;
+
+}
+
+.contact .form-control:focus{
+
+    border-color:var(--primary);
+
+    box-shadow:0 0 10px rgba(22,163,74,.15);
+
+}
+
+.contact textarea{
+
+    resize:none;
+
+}
+
+.contact .btn{
+
+    padding:14px 35px;
+
+}
+
+.contact iframe{
+
+    border-radius:20px;
+
+    margin-top:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.12);
+
+}
+
+.contact h3{
+
+    margin-bottom:25px;
+
+}
+
+.contact p{
+
+    margin-bottom:18px;
+
+}
+
+
+/*==========================
+      CARD HOVER EFFECT
+===========================*/
+
+.gallery-img,
+.testimonial-card,
+.contact iframe{
+
+    transition:0.35s;
+
+}
+
+.contact iframe:hover{
+
+    transform:scale(1.02);
+
+}
+
+.gallery-img:hover{
+
+    filter:brightness(105%);
+
+}
+
+
+/*==========================
+      RESPONSIVE
+===========================*/
+
+@media(max-width:992px){
+
+.gallery-img{
+
+    height:230px;
+
+}
+
+.testimonial-card{
+
+    margin-bottom:30px;
+
+}
+
+.volunteer{
+
+    text-align:center;
+
+}
+
+.volunteer .text-lg-end{
+
+    text-align:center !important;
+
+    margin-top:25px;
+
+}
+
+.contact iframe{
+
+    margin-top:35px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.gallery-img{
+
+    height:220px;
+
+}
+
+.testimonial-img{
+
+    width:90px;
+
+    height:90px;
+
+}
+
+.volunteer h2{
+
+    font-size:34px;
+
+}
+
+.contact{
+
+    text-align:center;
+
+}
+
+.contact iframe{
+
+    height:250px;
+
+}
+
+}
+
+/*=====================================================
+    STYLE.CSS - PART 4
+    Footer • Scroll Button • Utilities • Responsive
+======================================================*/
+
+/*==========================
+        FOOTER
+===========================*/
+
+footer{
+
+    background:var(--dark);
+
+    color:white;
+
+    padding:70px 0 20px;
+
+}
+
+footer h3,
+footer h4{
+
+    color:white;
+
+    margin-bottom:20px;
+
+}
+
+footer p{
+
+    color:#cbd5e1;
+
+}
+
+footer ul{
+
+    list-style:none;
+
+    padding:0;
+
+}
+
+footer ul li{
+
+    margin-bottom:12px;
+
+}
+
+footer ul li a{
+
+    color:#cbd5e1;
+
+    transition:.3s;
+
+}
+
+footer ul li a:hover{
+
+    color:var(--accent);
+
+    padding-left:5px;
+
+}
+
+footer hr{
+
+    border-color:rgba(255,255,255,.15);
+
+    margin:40px 0 20px;
+
+}
+
+/*==========================
+      SOCIAL ICONS
+===========================*/
+
+.social-icons{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-top:20px;
+
+}
+
+.social-icons a{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.08);
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    transition:.35s;
+
+    font-size:18px;
+
+}
+
+.social-icons a:hover{
+
+    background:var(--primary);
+
+    transform:translateY(-5px);
+
+}
+
+/*==========================
+    SCROLL TO TOP
+===========================*/
+
+#topBtn{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:50px;
+
+    height:50px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:var(--primary);
+
+    color:white;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    display:none;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+    transition:.35s;
+
+    z-index:999;
+
+}
+
+#topBtn:hover{
+
+    background:var(--secondary);
+
+    transform:translateY(-5px);
+
+}
+
+/*==========================
+      SCROLLBAR
+===========================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#e2e8f0;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:var(--secondary);
+
+}
+
+/*==========================
+      IMAGE EFFECTS
+===========================*/
+
+.hero-image,
+.about img,
+.project-card img,
+.gallery-img{
+
+    transition:.4s;
+
+}
+
+.hero-image:hover,
+.about img:hover{
+
+    transform:scale(1.03);
+
+}
+
+/*==========================
+      SECTION EFFECTS
+===========================*/
+
+section{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.service-card,
+.project-card,
+.feature-box,
+.testimonial-card{
+
+    will-change:transform;
+
+}
+
+/*==========================
+      SPACING
+===========================*/
+
+.row{
+
+    row-gap:30px;
+
+}
+
+/*==========================
+      RESPONSIVE
+===========================*/
+
+@media(max-width:1200px){
+
+.hero-content h1{
+
+    font-size:54px;
+
+}
+
+.about h2,
+section h2{
+
+    font-size:40px;
+
+}
+
+}
+
+@media(max-width:992px){
+
+.section-padding{
+
+    padding:80px 0;
+
+}
+
+.hero{
+
+    text-align:center;
+
+    padding-top:120px;
+
+}
+
+.hero-content{
+
+    margin-bottom:50px;
+
+}
+
+.hero-buttons{
+
+    justify-content:center;
+
+}
+
+.hero-content h1{
+
+    font-size:48px;
+
+}
+
+.about{
+
+    text-align:center;
+
+}
+
+.about img{
+
+    margin-bottom:40px;
+
+}
+
+footer{
+
+    text-align:center;
+
+}
+
+.social-icons{
+
+    justify-content:center;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+
+    font-size:40px;
+
+}
+
+.hero-content p{
+
+    font-size:16px;
+
+}
+
+section h2{
+
+    font-size:34px;
+
+}
+
+.about h2{
+
+    font-size:34px;
+
+}
+
+.navbar-brand{
+
+    font-size:24px;
+
+}
+
+.donate-btn{
+
+    margin-left:0;
+
+    margin-top:15px;
+
+}
+
+footer .col-lg-2,
+footer .col-lg-3,
+footer .col-lg-4{
+
+    margin-bottom:30px;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.hero{
+
+    min-height:90vh;
+
+}
+
+.hero-content h1{
+
+    font-size:34px;
+
+}
+
+.hero-buttons{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.hero-buttons .btn{
+
+    width:100%;
+
+    max-width:260px;
+
+}
+
+.section-padding{
+
+    padding:70px 0;
+
+}
+
+.gallery-img{
+
+    height:220px;
+
+}
+
+#topBtn{
+
+    width:45px;
+
+    height:45px;
+
+}
+
+}
+
+/*==========================
+      SMOOTH ANIMATION
+===========================*/
+
+.service-card,
+.project-card,
+.feature-box,
+.gallery-img,
+.testimonial-card,
+.social-icons a,
+.btn{
+
+    transition:all .35s ease;
+
+}
+
+/*==========================
+      SELECTION COLOR
+===========================*/
+
+::selection{
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+/*==========================
+      END
+===========================*/
